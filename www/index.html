@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notepad Plus</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="settings.css">
+  <link rel="stylesheet" href="editor-tools.css">
+  <link rel="stylesheet" href="folders.css">
+  <link rel="stylesheet" href="save-local.css">
+  <link rel="stylesheet" href="trash.css">
+  <link rel="stylesheet" href="search.css">
+  <link rel="stylesheet" href="accent.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="font.css">
+  <link rel="stylesheet" href="legal.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-left">
+      <i class="ri-menu-line icon-btn"></i>
+      <div class="logo-box"><i class="ri-file-edit-fill"></i></div>
+      <h1 class="brand">Notepad <span>Plus</span></h1>
+    </div>
+    <div class="top-right">
+      <i class="ri-search-line icon-btn"></i>
+      <i class="ri-settings-3-line icon-btn"></i>
+    </div>
+  </header>
+  <div class="search-bar">
+    <i class="ri-search-line"></i>
+    <input type="text" placeholder="Search your notes...">
+    <i class="ri-equalizer-line"></i>
+  </div>
+  <section class="quick-grid">
+    <div class="q-card"><i class="ri-file-add-line"></i><span>New Note</span></div>
+    <div class="q-card"><i class="ri-folder-fill"></i><span>Folders</span></div>
+    <div class="q-card"><i class="ri-star-fill"></i><span>Favorites</span></div>
+    <div class="q-card"><i class="ri-delete-bin-6-fill"></i><span>Trash</span></div>
+  </section>
+  <main class="notes-list">
+    <article class="note-card">
+      <div class="note-icon"><i class="ri-align-left"></i></div>
+      <div class="note-body">
+        <div class="note-head"><h3>Welcome to Notepad Plus!</h3><i class="ri-more-2-fill dots"></i></div>
+        <p class="note-text">A premium notepad for your ideas, notes and more...</p>
+        <div class="note-foot"><span><i class="ri-time-line"></i> Today, 9:41 PM</span><span class="badge b-gen">General</span></div>
+      </div>
+    </article>
+    <article class="note-card">
+      <div class="note-icon gold"><i class="ri-list-check-3"></i></div>
+      <div class="note-body">
+        <div class="note-head"><h3>My To-Do List</h3><i class="ri-more-2-fill dots"></i></div>
+        <div class="todo"><p>○ Complete project</p><p>○ Study for exam</p><p>○ Play GTA VI 😎</p></div>
+        <div class="note-foot"><span><i class="ri-time-line"></i> Today, 8:20 PM</span><span class="badge b-work">Work</span></div>
+      </div>
+    </article>
+    <article class="note-card">
+      <div class="note-icon"><i class="ri-image-line"></i></div>
+      <div class="note-body">
+        <div class="note-head"><h3>Ideas for Game</h3><i class="ri-more-2-fill dots"></i></div>
+        <div class="todo"><p>○ Open world map</p><p>○ Cool characters</p><p>○ Better UI</p></div>
+        <div class="note-foot"><span><i class="ri-time-line"></i> Today, 7:15 PM</span><span class="badge b-game">Game</span></div>
+      </div>
+    </article>
+    <article class="note-card">
+      <div class="note-icon gold"><i class="ri-lightbulb-fill"></i></div>
+      <div class="note-body">
+        <div class="note-head"><h3>Random Thoughts</h3><i class="ri-more-2-fill dots"></i></div>
+        <p class="note-text">Life is better when you keep going... ❤️</p>
+        <div class="note-foot"><span><i class="ri-time-line"></i> Yesterday, 10:30 PM</span><span class="badge b-per">Personal</span></div>
+      </div>
+    </article>
+    <article class="note-card">
+      <div class="note-icon gold"><i class="ri-graduation-cap-fill"></i></div>
+      <div class="note-body">
+        <div class="note-head"><h3>Study Notes</h3><i class="ri-more-2-fill dots"></i></div>
+        <p class="note-text">Physics Formula:<br>F = ma</p>
+        <div class="note-foot"><span><i class="ri-time-line"></i> Yesterday, 6:12 PM</span><span class="badge b-stu">Study</span></div>
+      </div>
+    </article>
+  </main>
+  <button class="fab"><i class="ri-add-line"></i></button>
+  <nav class="bottom-nav">
+    <div class="nav-item active"><i class="ri-home-5-fill"></i><span>Home</span></div>
+    <div class="nav-item"><i class="ri-folder-line"></i><span>Folders</span></div>
+    <div class="nav-item"><i class="ri-star-line"></i><span>Favorites</span></div>
+    <div class="nav-item"><i class="ri-history-line"></i><span>History</span></div>
+    <div class="nav-item"><i class="ri-more-fill"></i><span>More</span></div>
+  </nav>
+  <div id="editorModal" class="editor-modal">
+    <div class="ed-top">
+      <div class="ed-top-left">
+        <i class="ri-close-line ed-close" id="closeEditor"></i>
+        <div class="ed-logo"><i class="ri-file-add-line"></i></div>
+        <h2 class="ed-title">New <span>Note</span></h2>
+      </div>
+      <button class="save-pill"><i class="ri-save-3-fill"></i> Save</button>
+    </div>
+    <div class="title-box">
+      <i class="ri-pencil-fill"></i>
+      <input type="text" placeholder="Note Title...">
+    </div>
+    <div class="ed-container">
+      <div class="ed-toolbar">
+        <button><b>B</b></button><button><i>I</i></button>
+        <button><u>U</u></button><button><s>S</s></button>
+        <span class="sep"></span>
+        <button><i class="ri-list-unordered"></i></button>
+        <button><i class="ri-list-ordered"></i></button>
+        <span class="sep"></span>
+        <button><i class="ri-arrow-go-back-line"></i></button>
+        <button><i class="ri-arrow-go-forward-line"></i></button>
+      </div>
+      <textarea class="ed-area" placeholder="Start writing your note..."></textarea>
+      <aside id="catDrawer" class="cat-drawer">
+        <div id="drawerHandle" class="drawer-handle"><span></span><span></span></div>
+        <div class="drawer-inner">
+          <div class="dr-head">
+            <div><i class="ri-palette-fill gold-ic"></i> Choose Category</div>
+            <i class="ri-arrow-right-s-line"></i>
+          </div>
+          <div class="cat-grid">
+            <div class="cat-item active"><i class="ri-folder-fill c-ylw"></i><span>General</span></div>
+            <div class="cat-item"><i class="ri-briefcase-4-fill c-blu"></i><span>Work</span></div>
+            <div class="cat-item"><i class="ri-user-fill c-pnk"></i><span>Personal</span></div>
+            <div class="cat-item"><i class="ri-graduation-cap-fill c-grn"></i><span>Study</span></div>
+            <div class="cat-item"><i class="ri-gamepad-fill c-grn"></i><span>Game</span></div>
+            <div class="cat-item"><i class="ri-lightbulb-fill c-ylw"></i><span>Ideas</span></div>
+            <div class="cat-item"><i class="ri-file-text-fill c-sky"></i><span>Notes</span></div>
+            <div class="cat-item"><i class="ri-more-fill c-gry"></i><span>Other</span></div>
+          </div>
+          <div class="dr-opts">
+            <div class="dr-row">
+              <div class="dr-lbl"><i class="ri-folder-fill gold-ic"></i><span>Save in Folder</span></div>
+              <i class="ri-arrow-right-s-line"></i>
+            </div>
+            <div class="dr-row">
+              <div class="dr-lbl"><i class="ri-time-line gold-ic"></i><span>Add Reminder</span></div>
+              <label class="sw"><input type="checkbox"><span></span></label>
+            </div>
+            <div class="dr-row">
+              <div class="dr-lbl"><i class="ri-pushpin-fill gold-ic"></i><span>Pin Note</span></div>
+              <label class="sw"><input type="checkbox"><span></span></label>
+            </div>
+            <div class="dr-row">
+              <div class="dr-lbl"><i class="ri-lock-fill gold-ic"></i>
+                <div><b>Password Protect</b><small>Keep your note private</small></div>
+              </div>
+              <label class="sw"><input type="checkbox"><span></span></label>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+  <script src="ui.js"></script>
+  <script src="settings.js"></script>
+  <script src="editor-tools.js"></script>
+  <script src="folders.js"></script>
+  <script src="save-local.js"></script>
+  <script src="trash.js"></script>
+  <script src="search.js"></script>
+  <script src="accent.js"></script>
+  <script src="theme.js"></script>
+  <script src="font.js"></script>
+  <script src="legal.js"></script>
+</body>
+</html>

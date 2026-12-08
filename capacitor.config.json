@@ -1,0 +1,6 @@
+{
+  "appId": "com.anshtiwari.notepadplus",
+  "appName": "Notepad Plus",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}

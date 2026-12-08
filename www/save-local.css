@@ -1,0 +1,38 @@
+.sv-modal {
+  position: fixed; inset: 0; height: 100dvh; z-index: 80; display: none; flex-direction: column;
+  background: #0d0d10; padding: 14px;
+}
+.sv-modal.show { display: flex; }
+.sv-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.sv-top-l { display: flex; align-items: center; gap: 10px; }
+.sv-btn-ic {
+  width: 36px; height: 36px; border-radius: 10px; background: #18181d; border: 1px solid #2e2c24;
+  color: #f5c84c; font-size: 20px; display: grid; place-items: center; cursor: pointer;
+}
+.sv-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+.sv-tab {
+  background: #17171c; border: 1px solid #2b2b33; color: #dcdce2; border-radius: 12px;
+  padding: 10px; font-size: 13.5px; font-weight: 600; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+}
+.sv-tab.active { border-color: #f5c84c; background: #262013; color: #f5c84c; }
+.sv-path { font-size: 12px; color: #9c9ca6; margin-bottom: 10px; padding: 6px 10px; background: #141418; border-radius: 8px; }
+.sv-list { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+.sv-item {
+  display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 12px;
+  background: #16161b; border: 1px solid #26262e; font-size: 14px; color: #f0f0f5; cursor: pointer;
+}
+.sv-item.file { opacity: 0.65; cursor: default; }
+.sv-item i { font-size: 19px; color: #f5c84c; }
+.sv-item.file i { color: #8c8c96; }
+.sv-foot {
+  border-top: 1px solid #26262e; padding-top: 12px; display: flex; flex-direction: column; gap: 10px;
+}
+.sv-name {
+  width: 100%; background: #16161b; border: 1px solid #353022; border-radius: 12px;
+  padding: 11px 12px; color: #fff; font-size: 14.5px; outline: none;
+}
+.sv-confirm {
+  width: 100%; background: linear-gradient(135deg, #ffe07d, #f0b932); color: #111;
+  border: none; border-radius: 12px; padding: 13px; font-size: 15px; font-weight: 700; cursor: pointer;
+}

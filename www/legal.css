@@ -1,0 +1,24 @@
+.leg-modal {
+  position: fixed; inset: 0; height: 100dvh; z-index: 85; display: none; flex-direction: column;
+  background: #0c0c0f; padding: 14px; overflow-y: auto;
+}
+.leg-modal.show { display: flex; }
+.leg-top { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; flex-shrink: 0; }
+.leg-back {
+  width: 38px; height: 38px; border-radius: 12px; background: #18181d;
+  border: 1px solid #2b2922; color: var(--acc); font-size: 22px;
+  display: grid; place-items: center; cursor: pointer;
+}
+.leg-title { font-size: 19px; font-weight: 700; color: #fff; }
+.leg-box {
+  background: #141418; border: 1px solid #26262e; border-radius: 16px;
+  padding: 16px; color: #d6d6de; font-size: 13.5px; line-height: 1.6;
+}
+.leg-box h4 { color: var(--acc); font-size: 14.5px; margin: 14px 0 6px; }
+.leg-box p { margin-bottom: 8px; }
+.leg-box ul { padding-left: 18px; margin-bottom: 8px; }
+.leg-box li { margin-bottom: 5px; }
+body.light-theme .leg-modal { background: #f3f4f8; }
+body.light-theme .leg-back, body.light-theme .leg-box { background: #fff; border-color: #e2e4ec; }
+body.light-theme .leg-title { color: #16171d; }
+body.light-theme .leg-box { color: #3a3d4a; }
